@@ -15,3 +15,7 @@
   * 용어 2-1
 # 문서 링크
 [Test] (https://github.com/tkdgus1142/tkdgus)
+
+[미생성 문서1] (https://github.com/tkdgus1142/tkdgus/wiki/미생성)
+
+[[미생성 문서2]]
